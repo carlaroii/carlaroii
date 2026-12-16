@@ -10,6 +10,6 @@ Me interesa la **integración hardware-software**: sistemas embebidos, aviónica
 
 ### Proyectos destacados
 
-- **[pendulo_invertido](https://github.com/carlaroii/pendulo_invertido)**: robot autoequilibrado con PCB propia (KiCad), ESP32, IMU MPU-6050 y control PID.
+- **[pendulo-invertido](https://github.com/carlaroii/pendulo-invertido)**: robot autoequilibrado con PCB propia (KiCad), ESP32, IMU MPU-6050 y control PID.
 - **[clasificador-piezas-vision](https://github.com/carlaroii/clasificador-piezas-vision)**: clasificación de piezas en tiempo real con Raspberry Pi y OpenCV, con un error medio de medida de 0,64 mm y sin redes neuronales.
-- **[chatbot_asistencial](https://github.com/carlaroii/chatbot_asistencial)**: asistente de voz para personas mayores (voluntariado en Cruz Roja), con Python, Streamlit y un LLM local.
+- **[chatbot-asistencial](https://github.com/carlaroii/chatbot-asistencial)**: asistente de voz para personas mayores (voluntariado en Cruz Roja), con Python, Streamlit y un LLM local.
