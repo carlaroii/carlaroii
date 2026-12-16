@@ -1,12 +1,12 @@
-## Hola, soy Carla 👋
+## Hola, soy Carla
 
 Estudiante de último curso del **Grado en Robótica** en la Universidade de Santiago de Compostela (EPSE Lugo).
 
 Me interesa la **integración hardware-software**: sistemas embebidos, aviónica y drones. Me gusta llevar los proyectos desde el diseño de la placa hasta el firmware y las pruebas sobre el sistema real.
 
-- 🛩️ Piloto de drones con certificados **A1/A3 y A2**
-- 📡 Ahora mismo: receptor **ADS-B** con RTL-SDR y Raspberry Pi
-- 🔧 Herramientas: C/C++ en microcontroladores (ESP32), Python, OpenCV, ROS 2, KiCad, MATLAB
+- Piloto de drones con certificados A1/A3 y A2
+- Ahora mismo: receptor ADS-B con RTL-SDR y Raspberry Pi
+- Herramientas: C/C++ en microcontroladores (ESP32), Python, OpenCV, ROS 2, KiCad, MATLAB
 
 ### Proyectos destacados
 
